@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SheUnity Labs | Empowering Youth in Tech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/company logo.png" alt="SheUnity Labs Logo">
+        </div>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle Navigation">
+            ☰
+        </button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#who-we-are">Who We Are</a>
+            <a href="#programs">Our Programs</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#support" class="cta-nav-btn">Partner With Us</a>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-banner">
+        <div class="hero-content">
+            <span class="badge">Community-Based Organization</span>
+            <h1>SheUnity Labs</h1>
+            <p class="subtitle">Empowering young mothers, school dropouts,girls and youth through tech</p>
+            <div class="hero-actions">
+                <a href="#programs" class="btn-primary">Explore Programs</a>
+                <a href="#support" class="btn-secondary">Join Our Mission</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="content-container">
+        
+        <section id="who-we-are" class="info-card-section">
+            <div class="section-header">
+                <h2>Who We Are</h2>
+                <div class="accent-line"></div>
+            </div>
+            <p class="lead-text">We are dedicated to empowering young women facing barriers to education and employment with the skills, mentorship, and opportunities needed to thrive in the digital economy.</p>
+        </section>
+
+        <section id="programs" class="programs-section">
+            <div class="section-header">
+                <h2>Our Impact Programs</h2>
+                <div class="accent-line"></div>
+            </div>
+            
+            <div class="program-grid">
+                <div class="program-card">
+                    <div class="card-icon">💻</div>
+                    <h3>Online Webinars</h3>
+                    <p>Inspiring and encouraging our target audience to confidently enter the tech ecosystem by breaking misconceptions.</p>
+                </div>
+
+                <div class="program-card">
+                    <div class="card-icon">🤝</div>
+                    <h3>Mentorship</h3>
+                    <p>Providing hands-on guidance, continuous career tracking, and a warm, supportive community space.</p>
+                </div>
+
+                <div class="program-card">
+                    <div class="card-icon">🚀</div>
+                    <h3>TechHer Empowerment</h3>
+                    <p>Specialized physical training tracks designed to uplift young mothers and school dropouts with actionable digital skills.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="upcoming" class="highlight-launch-box">
+            <div class="launch-tag">Upcoming Cohort</div>
+            <h3>TechHer Empowerment Program</h3>
+            <p>Our flagship 6-week cohort designed for young women aged 18–25 from Mombasa officially begins this <strong>July</strong>. We are currently locking in final schedules and preparation tracks.</p>
+            <a href="#support" class="animated-link">Inquire to Sponsor or Join →</a>
+        </section>
+
+        <section id="support" class="cta-banner-panel">
+            <h2>Support Our Mission</h2>
+            <p>We welcome corporate partnerships, individual sponsorships, and donations to scale our infrastructure and reach more communities worldwide.</p>
+            <a href="mailto:info.sheunity@gmail.com" class="btn-primary">Contact via Email</a>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <div class="section-header">
+                <h2>Our Community in Action</h2>
+                <div class="accent-line"></div>
+            </div>
+            <div class="image-grid">
+                
+                <div class="photo-card">
+                    <div class="img-wrapper">
+                        <img src="images/Beyond coding webinar.png" alt="Beyond Coding Webinar Flyer">
+                    </div>
+                    <div class="photo-info">
+                        <p>Beyond Coding Webinars</p>
+                    </div>
+                </div>
+
+                <div class="photo-card">
+                    <div class="img-wrapper">
+                        <img src="images/Webinar 2.png" alt="Digital Skills Webinar Flyer">
+                    </div>
+                    <div class="photo-info">
+                        <p>Digital Skills & Journey Planning</p>
+                    </div>
+                </div>
+
+                <div class="photo-card">
+                    <div class="img-wrapper">
+                        <img src="images/techher-program.png" alt="TechHer Program Flyer">
+                    </div>
+                    <div class="photo-info">
+                        <p>TechHer Empowerment Cohorts</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SheUnity Labs. All Rights Reserved.</p>
+        <p class="footer-sub">Mombasa, Kenya | Community Based Organization</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const navMenu = document.getElementById('navMenu');
+
+        menuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
